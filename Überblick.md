@@ -1,6 +1,6 @@
 # Fertiggestellte Stile
 
-- Uni Bern: Musikwissenschaft (note)
+- Uni Bern Institut für Musikwissenschaft (note)
 
 
 # Stile in Entwicklung
