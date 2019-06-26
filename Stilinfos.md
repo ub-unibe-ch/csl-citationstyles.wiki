@@ -15,7 +15,7 @@ Fraglich ist, wie verbindlich die Richtlininen sind.
 
 # Sozialwissenschaften
 
-[Richtlinien](http://www.ikmb.unibe.ch/unibe/portal/fak_wiso/c_dep_sowi/content/e39765/e39776/e76060/e191084/files191093/WieschreibeicheinewissenschaftlicheArbeit_Vers19_ger.pdf)¨
+[Richtlinien](http://www.ikmb.unibe.ch/unibe/portal/fak_wiso/c_dep_sowi/content/e39765/e39776/e76060/e191084/files191093/WieschreibeicheinewissenschaftlicheArbeit_Vers19_ger.pdf)
 
 Verblindlichkeit nicht sicher...
 
