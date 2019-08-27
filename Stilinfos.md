@@ -3,6 +3,13 @@
 
 # Religionswissenschaft
 
+Stilinfos [hier](https://www.relwi.unibe.ch/e40345/e40352/e260154/files260156/leitfaden08_ger.pdf)
+
+Aber: "Wer mit einem Bibliographie-Programm wie Endnote oder BibTEX arbeitet, hat Dispenz, was
+den genauen Aufbau der bibliographischen Angaben angeht. Es ist ein Style zu wählen, der dem
+nachfolgend beschriebenen System möglichst nahe kommt, es muss aber kein eigener Style programmiert werden, nur weil das Programm an einer Stelle einen Punkt macht, wo wir ein Komma
+vorschreiben" (Seite 19, FN 3)
+
 
 # Theologie
 
